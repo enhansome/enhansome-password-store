@@ -630,8 +630,8 @@
                 "id": 82002997,
                 "language": "Shell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T00:46:43Z",
-                "open_issues": 49,
+                "last_commit": "2026-11-28T18:03:38Z",
+                "open_issues": 22,
                 "owner": "pass-extension",
                 "repo": "pass-otp",
                 "stars": 1500,
@@ -1092,11 +1092,11 @@
             "id": 808556173,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T02:27:43Z",
+            "last_commit": "2026-11-28T05:33:30Z",
             "open_issues": 35,
             "owner": "agrahn",
             "repo": "Android-Password-Store",
-            "stars": 500,
+            "stars": 504,
             "topics": [
               "android",
               "autofill",
@@ -2001,7 +2001,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:29:45.054Z",
+    "last_updated": "2026-11-29T02:36:04.726Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome pass extensions and interfaces (for zx2c4's pass)",
