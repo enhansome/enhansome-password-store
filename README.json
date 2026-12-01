@@ -630,8 +630,8 @@
                 "id": 82002997,
                 "language": "Shell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T00:21:45Z",
-                "open_issues": 21,
+                "last_commit": "2026-11-30T16:16:03Z",
+                "open_issues": 24,
                 "owner": "pass-extension",
                 "repo": "pass-otp",
                 "stars": 1500,
@@ -1072,7 +1072,7 @@
             "language": "Rust",
             "license": "GPL-3.0",
             "last_commit": "2026-09-14T17:08:33Z",
-            "open_issues": 33,
+            "open_issues": 34,
             "owner": "cortex",
             "repo": "ripasso",
             "stars": 837,
@@ -1092,8 +1092,8 @@
             "id": 808556173,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T17:23:30Z",
-            "open_issues": 34,
+            "last_commit": "2026-12-01T00:44:06Z",
+            "open_issues": 33,
             "owner": "agrahn",
             "repo": "Android-Password-Store",
             "stars": 504,
@@ -1949,7 +1949,7 @@
             "open_issues": 2,
             "owner": "unode",
             "repo": "firefox_decrypt",
-            "stars": 2522,
+            "stars": 2523,
             "topics": [
               "command-line-tool",
               "extract-passwords",
@@ -2001,7 +2001,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:55:22.837Z",
+    "last_updated": "2026-12-01T10:09:35.583Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome pass extensions and interfaces (for zx2c4's pass)",
