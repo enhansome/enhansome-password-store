@@ -630,11 +630,11 @@
                 "id": 82002997,
                 "language": "Shell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T16:16:03Z",
-                "open_issues": 24,
+                "last_commit": "2026-12-01T14:19:34Z",
+                "open_issues": 26,
                 "owner": "pass-extension",
                 "repo": "pass-otp",
-                "stars": 1500,
+                "stars": 1503,
                 "topics": [
                   "otpauth",
                   "password-store"
@@ -1054,7 +1054,7 @@
             "open_issues": 49,
             "owner": "browserpass",
             "repo": "browserpass-extension",
-            "stars": 1023,
+            "stars": 1022,
             "topics": []
           },
           "first_seen": "2026-08-28T05:36:01.093Z"
@@ -1092,11 +1092,11 @@
             "id": 808556173,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T00:44:06Z",
-            "open_issues": 33,
+            "last_commit": "2026-12-02T15:50:05Z",
+            "open_issues": 34,
             "owner": "agrahn",
             "repo": "Android-Password-Store",
-            "stars": 504,
+            "stars": 503,
             "topics": [
               "android",
               "autofill",
@@ -1389,7 +1389,7 @@
             "open_issues": 10,
             "owner": "CGenie",
             "repo": "alfred-pass",
-            "stars": 89,
+            "stars": 90,
             "topics": []
           },
           "first_seen": "2026-08-28T05:36:01.093Z"
@@ -1531,8 +1531,8 @@
             "id": 156432593,
             "language": "Shell",
             "license": "GPL-3.0",
-            "last_commit": "2025-05-21T20:37:12Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-01T18:27:31Z",
+            "open_issues": 0,
             "owner": "rafi",
             "repo": "tmux-pass",
             "stars": 24,
@@ -1761,8 +1761,8 @@
             "id": 947881328,
             "language": "JavaScript",
             "license": "ISC",
-            "last_commit": "2026-10-24T02:07:01Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-02T05:16:03Z",
+            "open_issues": 6,
             "owner": "parcel-pm",
             "repo": "parcel",
             "stars": 9,
@@ -2001,7 +2001,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T10:09:35.583Z",
+    "last_updated": "2026-12-02T16:59:40.706Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome pass extensions and interfaces (for zx2c4's pass)",
