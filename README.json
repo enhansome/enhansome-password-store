@@ -17,8 +17,8 @@
                 "id": 122757826,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T14:19:27Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-08T00:16:22Z",
+                "open_issues": 4,
                 "owner": "pass-extension",
                 "repo": "pass-audit",
                 "stars": 104,
@@ -350,7 +350,7 @@
                 "open_issues": 0,
                 "owner": "vy",
                 "repo": "pass-extension-copyq",
-                "stars": 9,
+                "stars": 10,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:36:01.093Z"
@@ -422,11 +422,11 @@
                 "id": 78456127,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T21:40:30Z",
-                "open_issues": 14,
+                "last_commit": "2026-12-08T14:34:42Z",
+                "open_issues": 6,
                 "owner": "pass-extension",
                 "repo": "pass-import",
-                "stars": 919,
+                "stars": 924,
                 "topics": [
                   "import",
                   "importer",
@@ -630,11 +630,11 @@
                 "id": 82002997,
                 "language": "Shell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T14:19:34Z",
-                "open_issues": 26,
+                "last_commit": "2026-12-18T09:59:44Z",
+                "open_issues": 14,
                 "owner": "pass-extension",
                 "repo": "pass-otp",
-                "stars": 1503,
+                "stars": 1507,
                 "topics": [
                   "otpauth",
                   "password-store"
@@ -654,11 +654,11 @@
                 "id": 81016953,
                 "language": "Shell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T00:52:21Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-07T23:20:19Z",
+                "open_issues": 7,
                 "owner": "pass-extension",
                 "repo": "pass-tomb",
-                "stars": 436,
+                "stars": 438,
                 "topics": [
                   "pass",
                   "pass-extension",
@@ -683,11 +683,11 @@
                 "id": 80303828,
                 "language": "Shell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T00:23:43Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-08T21:40:15Z",
+                "open_issues": 7,
                 "owner": "pass-extension",
                 "repo": "pass-update",
-                "stars": 326,
+                "stars": 327,
                 "topics": [
                   "pass",
                   "pass-extension",
@@ -970,10 +970,10 @@
             "language": "Swift",
             "license": "MIT",
             "last_commit": "2026-09-26T07:26:02Z",
-            "open_issues": 178,
+            "open_issues": 181,
             "owner": "mssun",
             "repo": "passforios",
-            "stars": 1649,
+            "stars": 1654,
             "topics": [
               "ios-app",
               "password-manager",
@@ -997,10 +997,10 @@
             "language": "Swift",
             "license": "MIT",
             "last_commit": "2026-09-26T07:26:02Z",
-            "open_issues": 178,
+            "open_issues": 181,
             "owner": "mssun",
             "repo": "passforios",
-            "stars": 1649,
+            "stars": 1654,
             "topics": [
               "ios-app",
               "password-manager",
@@ -1027,7 +1027,7 @@
             "open_issues": 14,
             "owner": "passff",
             "repo": "passff",
-            "stars": 1281,
+            "stars": 1280,
             "topics": [
               "firefox-extension",
               "javascript",
@@ -1054,7 +1054,7 @@
             "open_issues": 49,
             "owner": "browserpass",
             "repo": "browserpass-extension",
-            "stars": 1022,
+            "stars": 1025,
             "topics": []
           },
           "first_seen": "2026-08-28T05:36:01.093Z"
@@ -1071,11 +1071,11 @@
             "id": 85009378,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-09-14T17:08:33Z",
-            "open_issues": 34,
+            "last_commit": "2026-12-29T14:36:27Z",
+            "open_issues": 21,
             "owner": "cortex",
             "repo": "ripasso",
-            "stars": 837,
+            "stars": 838,
             "topics": []
           },
           "first_seen": "2026-08-28T05:36:01.093Z"
@@ -1092,11 +1092,11 @@
             "id": 808556173,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T15:50:05Z",
-            "open_issues": 34,
+            "last_commit": "2027-01-02T01:14:27Z",
+            "open_issues": 39,
             "owner": "agrahn",
             "repo": "Android-Password-Store",
-            "stars": 503,
+            "stars": 524,
             "topics": [
               "android",
               "autofill",
@@ -1129,8 +1129,8 @@
             "id": 52992791,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-08-18T11:15:50Z",
-            "open_issues": 14,
+            "last_commit": "2026-12-21T23:39:41Z",
+            "open_issues": 12,
             "owner": "geluk",
             "repo": "pass-winmenu",
             "stars": 425,
@@ -1158,11 +1158,11 @@
             "id": 41371296,
             "language": "Python",
             "license": "LGPL-3.0",
-            "last_commit": "2026-11-26T16:42:17Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-28T00:30:57Z",
+            "open_issues": 2,
             "owner": "languitar",
             "repo": "pass-git-helper",
-            "stars": 376,
+            "stars": 377,
             "topics": []
           },
           "first_seen": "2026-08-28T05:36:01.093Z"
@@ -1179,7 +1179,7 @@
             "id": 308097248,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-10T19:57:55Z",
+            "last_commit": "2026-12-28T11:07:50Z",
             "open_issues": 8,
             "owner": "timvisee",
             "repo": "prs",
@@ -1232,7 +1232,7 @@
             "open_issues": 8,
             "owner": "NicolasPetton",
             "repo": "pass",
-            "stars": 200,
+            "stars": 199,
             "topics": []
           },
           "first_seen": "2026-08-28T05:36:01.093Z"
@@ -1270,11 +1270,11 @@
             "id": 222878362,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-20T21:38:32Z",
+            "last_commit": "2026-12-18T16:14:42Z",
             "open_issues": 0,
             "owner": "bergercookie",
             "repo": "awesome-albert-plugins",
-            "stars": 166,
+            "stars": 167,
             "topics": [
               "albert",
               "albert-plugins",
@@ -1326,7 +1326,7 @@
             "open_issues": 6,
             "owner": "adur1990",
             "repo": "Pass-for-macOS",
-            "stars": 122,
+            "stars": 121,
             "topics": [
               "autofill-passwords",
               "browser-extension",
@@ -1389,7 +1389,7 @@
             "open_issues": 10,
             "owner": "CGenie",
             "repo": "alfred-pass",
-            "stars": 90,
+            "stars": 91,
             "topics": []
           },
           "first_seen": "2026-08-28T05:36:01.093Z"
@@ -1406,11 +1406,11 @@
             "id": 829612366,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-07-03T01:18:17Z",
-            "open_issues": 6,
+            "last_commit": "2026-12-10T06:31:43Z",
+            "open_issues": 7,
             "owner": "grimsteel",
             "repo": "pass-secret-service",
-            "stars": 89,
+            "stars": 90,
             "topics": []
           },
           "first_seen": "2026-08-28T05:36:01.093Z"
@@ -1457,7 +1457,7 @@
             "open_issues": 4,
             "owner": "akermu",
             "repo": "krunner-pass",
-            "stars": 39,
+            "stars": 40,
             "topics": [
               "kde",
               "krunner",
@@ -1535,7 +1535,7 @@
             "open_issues": 0,
             "owner": "rafi",
             "repo": "tmux-pass",
-            "stars": 24,
+            "stars": 25,
             "topics": [
               "bash",
               "fzf",
@@ -1602,7 +1602,7 @@
             "id": 659717878,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-10-01T11:44:29Z",
+            "last_commit": "2026-12-16T18:59:39Z",
             "open_issues": 1,
             "owner": "chrisgrieser",
             "repo": "alfred-pass",
@@ -1611,6 +1611,38 @@
               "alfred-workflow",
               "pass-cli",
               "password-manager"
+            ]
+          },
+          "first_seen": "2026-08-28T05:36:01.093Z"
+        },
+        {
+          "node_type": "item",
+          "title": "gopass-secret-service",
+          "description": "D-Bus Secret Service provider backed by gopass, so desktop apps (browsers, Electron apps, NetworkManager) store their secrets in the password store.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "D-Bus Secret Service provider using GoPass as backend - store secrets from any app in your GPG-encrypted password store",
+            "homepage": null,
+            "id": 1146959164,
+            "language": "Go",
+            "license": "MIT",
+            "last_commit": "2026-12-31T00:40:43Z",
+            "open_issues": 1,
+            "owner": "nikicat",
+            "repo": "gopass-secret-service",
+            "stars": 17,
+            "topics": [
+              "dbus",
+              "freedesktop",
+              "gnome-keyring",
+              "golang",
+              "gopass",
+              "gpg",
+              "linux",
+              "password-manager",
+              "secret-service",
+              "security"
             ]
           },
           "first_seen": "2026-08-28T05:36:01.093Z"
@@ -1633,38 +1665,6 @@
             "repo": "identities",
             "stars": 17,
             "topics": []
-          },
-          "first_seen": "2026-08-28T05:36:01.093Z"
-        },
-        {
-          "node_type": "item",
-          "title": "gopass-secret-service",
-          "description": "D-Bus Secret Service provider backed by gopass, so desktop apps (browsers, Electron apps, NetworkManager) store their secrets in the password store.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "D-Bus Secret Service provider using GoPass as backend - store secrets from any app in your GPG-encrypted password store",
-            "homepage": null,
-            "id": 1146959164,
-            "language": "Go",
-            "license": "MIT",
-            "last_commit": "2026-11-10T13:37:54Z",
-            "open_issues": 0,
-            "owner": "nikicat",
-            "repo": "gopass-secret-service",
-            "stars": 16,
-            "topics": [
-              "dbus",
-              "freedesktop",
-              "gnome-keyring",
-              "golang",
-              "gopass",
-              "gpg",
-              "linux",
-              "password-manager",
-              "secret-service",
-              "security"
-            ]
           },
           "first_seen": "2026-08-28T05:36:01.093Z"
         },
@@ -1723,6 +1723,27 @@
         },
         {
           "node_type": "item",
+          "title": "parcel",
+          "description": "Chrome & Firefox browser extension with no external dependencies.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Simple password manager with no third-party dependencies.",
+            "homepage": null,
+            "id": 947881328,
+            "language": "JavaScript",
+            "license": "ISC",
+            "last_commit": "2026-12-31T14:11:10Z",
+            "open_issues": 5,
+            "owner": "parcel-pm",
+            "repo": "parcel",
+            "stars": 10,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T05:36:01.093Z"
+        },
+        {
+          "node_type": "item",
           "title": "pass-zsh-completion",
           "description": "pass zsh completion plugin.",
           "children": [],
@@ -1751,27 +1772,6 @@
         },
         {
           "node_type": "item",
-          "title": "parcel",
-          "description": "Chrome & Firefox browser extension with no external dependencies.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Simple password manager with no third-party dependencies.",
-            "homepage": null,
-            "id": 947881328,
-            "language": "JavaScript",
-            "license": "ISC",
-            "last_commit": "2026-12-02T05:16:03Z",
-            "open_issues": 6,
-            "owner": "parcel-pm",
-            "repo": "parcel",
-            "stars": 9,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T05:36:01.093Z"
-        },
-        {
-          "node_type": "item",
           "title": "pext_module_pass",
           "description": "Password management module for Pext.",
           "children": [],
@@ -1786,7 +1786,7 @@
             "open_issues": 5,
             "owner": "Pext",
             "repo": "pext_module_pass",
-            "stars": 9,
+            "stars": 8,
             "topics": [
               "hacktoberfest",
               "linux",
@@ -1949,7 +1949,7 @@
             "open_issues": 2,
             "owner": "unode",
             "repo": "firefox_decrypt",
-            "stars": 2523,
+            "stars": 2536,
             "topics": [
               "command-line-tool",
               "extract-passwords",
@@ -2001,7 +2001,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T16:59:40.706Z",
+    "last_updated": "2027-01-02T02:12:34.626Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome pass extensions and interfaces (for zx2c4's pass)",
